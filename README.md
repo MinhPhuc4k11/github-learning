@@ -2,7 +2,7 @@
 
 xd
 
-Hello from Developer A
+Hello from Developer A and Developer B
 
 \## Branch Practice
 
