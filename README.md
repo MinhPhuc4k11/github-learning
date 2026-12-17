@@ -2,7 +2,7 @@
 
 xd
 
-abc123
+Hello from Developer B
 
 \## Branch Practice
 
